@@ -1,0 +1,6 @@
+{
+  "name": "PrimeHealth Center",
+  "description": "Premium multi-page healthcare portal with real-time appointment booking, healthcare services breakdown, patient credentials portal, interactive FAQ, and luxury medical design assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
